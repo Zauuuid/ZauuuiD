@@ -1,0 +1,16 @@
+<svg width="900" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Zayed Bawazir, full-stack developer and security researcher">
+  <style>
+    text { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; text-anchor: middle }
+    .star { fill: #cfe3ff; animation: t 6s ease-in-out infinite }
+    .b { animation-delay: 2s } .c { animation-delay: 4s }
+    @keyframes t { 0%,100% { opacity: .15 } 50% { opacity: .8 } }
+    @media (prefers-reduced-motion: reduce) { .star { animation: none; opacity: .5 } }
+  </style>
+  <rect width="900" height="220" rx="14" fill="#0d1117"/>
+  <g class="star"><circle cx="72" cy="44" r="1.6"/><circle cx="240" cy="180" r="1"/><circle cx="690" cy="34" r="1.3"/><circle cx="842" cy="128" r="1.5"/></g>
+  <g class="star b"><circle cx="150" cy="96" r="1"/><circle cx="330" cy="30" r="1.4"/><circle cx="606" cy="188" r="1.1"/><circle cx="780" cy="72" r="1"/></g>
+  <g class="star c"><circle cx="108" cy="162" r="1.3"/><circle cx="520" cy="28" r="1"/><circle cx="748" cy="172" r="1.5"/><circle cx="196" cy="42" r="1"/></g>
+  <text x="450" y="104" font-size="38" font-weight="600" fill="#e6edf3" letter-spacing="1">Zayed Bawazir</text>
+  <rect x="420" y="124" width="60" height="1.5" fill="#6ca8d8"/>
+  <text x="450" y="156" font-size="14" fill="#8b9bb0" letter-spacing="4">FULL-STACK DEVELOPER · SECURITY RESEARCHER</text>
+</svg>
